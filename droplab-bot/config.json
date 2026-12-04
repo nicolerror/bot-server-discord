@@ -1,0 +1,33 @@
+{
+  "token": "MTU3ODE0MTU0NjEwMzA0NjI5Ng.Getbr7.9OT-FYclA0jC-yC9IWYcp6x8Q7Vwu7FoYvojvI",
+  "guild_id": 1578086849514053783,
+  "store_url": "https://tty2yj-9v.myshopify.com",
+  "discount_code": "PAALE10",
+  "timezone": "Europe/Rome",
+  "shopify": {
+    "shop_domain": "tty2yj-9v.myshopify.com",
+    "admin_token": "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",
+    "api_version": "2026-10",
+    "currency": "EUR"
+  },
+  "canali": {
+    "benvenuto": 1578090202507780096,
+    "catalogo": 1578090415658377396,
+    "stato_servizi": 1578090645350916217,
+    "richieste_prodotti": 1578090752863502396,
+    "recensioni": 1578146231824289937,
+    "log_transcript": 1578146357947142195,
+    "ticket": 1578090612547125440
+  },
+  "categorie": {
+    "supporto": 1578090571401142446
+  },
+  "ruoli": {
+    "cliente": 1578147056550289572,
+    "membro": 1578148183903699024,
+    "staff": [
+      1578087355175407796,
+      1578105830954504224
+    ]
+  }
+}

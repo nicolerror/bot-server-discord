@@ -1,0 +1,33 @@
+{
+  "token": "INSERISCI_IL_TOKEN_DEL_BOT",
+  "guild_id": 0,
+  "store_url": "https://tuo-store.myshopify.com",
+  "discount_code": "DISCORD10",
+  "timezone": "Europe/Rome",
+  "shopify": {
+    "shop_domain": "tuo-store.myshopify.com",
+    "admin_token": "",
+    "api_version": "2026-10",
+    "currency": "EUR"
+  },
+  "canali": {
+    "benvenuto": 0,
+    "catalogo": 0,
+    "stato_servizi": 0,
+    "richieste_prodotti": 0,
+    "recensioni": 0,
+    "log_transcript": 0,
+    "ticket": 0
+  },
+  "categorie": {
+    "supporto": 0
+  },
+  "ruoli": {
+    "cliente": 0,
+    "membro": 0,
+    "staff": [
+      1578087355175407796,
+      1578105830954504224
+    ]
+  }
+}
